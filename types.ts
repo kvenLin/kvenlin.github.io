@@ -12,6 +12,8 @@ export interface FileSystemItem {
   children?: string[]; // IDs of children for folders
   isOpen?: boolean; // For folder expansion state
   date?: string;
+  csdnId?: string;
+  loadBody?: () => Promise<string>;
   tags?: string[];
   categories?: string[];
   summary?: string;

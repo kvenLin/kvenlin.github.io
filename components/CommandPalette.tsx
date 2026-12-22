@@ -41,10 +41,10 @@ const getHighlightSnippet = (
     const highlightClass = theme === 'dark'
       ? 'text-cyan-300 bg-cyan-900/30'
       : 'text-cyan-600 bg-cyan-100';
-    const highlighted = snippet.replace(
-      regex,
-      `<span class="${highlightClass} font-semibold px-0.5 rounded">$1</span>`,
-    );
+    const escape = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const highlighted = snippet.split(regex).map((part, i) => i % 2
+      ? `<span class="${highlightClass} font-semibold px-0.5 rounded">${escape(part)}</span>`
+      : escape(part)).join('');
     
     return { __html: highlighted };
 };

@@ -31,6 +31,17 @@ export const Dashboard: React.FC<DashboardProps> = ({
 }) => {
   // Current category path for drill-down navigation
   const [categoryPath, setCategoryPath] = useState<string[]>([]);
+  const archive = useMemo(() => {
+    const years = new Map<string, FileSystemItem[]>();
+    Object.values(files).filter(post => post.date && post.parentId?.startsWith('folder-posts'))
+      .sort((a, b) => Date.parse(b.date!) - Date.parse(a.date!))
+      .forEach(post => {
+        const year = post.date!.slice(0,4);
+        if (!years.has(year)) years.set(year, []);
+        years.get(year)!.push(post);
+      });
+    return Array.from(years);
+  }, [files]);
   // Track which category was clicked for expand animation
   const [expandingFromIndex, setExpandingFromIndex] = useState<number | null>(null);
   // Track animation direction: 'enter' for drilling down, 'exit' for going back
@@ -128,7 +139,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
         return true;
       })
       .sort((a, b) => new Date(b.date || '').getTime() - new Date(a.date || '').getTime())
-      .slice(0, currentPathString ? 20 : 4);
+      .slice(0, currentPathString || activeTag ? Infinity : 4);
   }, [files, currentPathString, activeTag]);
 
   // Navigation handlers
@@ -238,6 +249,25 @@ export const Dashboard: React.FC<DashboardProps> = ({
           theme={theme}
           onOpenFile={onOpenFile}
         />
+        {!activeTag && !categoryPath.length && archive.length > 0 && (
+          <section aria-label="文章归档" className="space-y-3">
+            <h3 className="font-bold tracking-widest text-sm mb-4">{language === 'zh' ? '文章归档' : 'Archive'}</h3>
+            {archive.map(([year, posts]) => (
+              <details key={year} className="border border-slate-500/25 rounded-xl px-4">
+                <summary className="cursor-pointer py-3 font-mono font-semibold">
+                  {year}<span className="ml-4 opacity-65 text-xs">{posts.length} {language === 'zh' ? '篇' : 'posts'}</span>
+                </summary>
+                {posts.map(post => (
+                  <button key={post.id} onClick={() => onOpenFile(post.id)}
+                    className="w-full text-left flex items-baseline gap-4 border-t border-slate-500/15 py-3 hover:text-cyan-500">
+                    <time className="text-xs font-mono opacity-70 shrink-0" dateTime={post.date}>{post.date?.slice(5,10)}</time>
+                    <span className="break-words min-w-0">{post.name.replace(/^\d{4}-\d\d-\d\d-/,'').replace(/\.md$/i,'')}</span>
+                  </button>
+                ))}
+              </details>
+            ))}
+          </section>
+        )}
       </div>
     </motion.div>
   );

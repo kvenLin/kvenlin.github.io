@@ -41,14 +41,20 @@ const MarkdownRendererComponent: React.FC<MarkdownRendererProps> = ({
   theme = 'dark',
 }) => {
   const isDark = theme === 'dark';
+  imageEntriesRef.current = [];
   return (
   <ReactMarkdown
     remarkPlugins={[remarkGfm]}
-    rehypePlugins={[rehypeRaw]}
+    rehypePlugins={activeFile.csdnId ? [] : [rehypeRaw]}
     components={{
+      pre: ({ children }) => <div className="my-5 min-w-0 overflow-x-auto">{children}</div>,
+      a: ({ node, ...props }) => <a {...props} className={isDark ? 'text-cyan-300 hover:underline' : 'text-cyan-800 hover:underline'} />,
       h1: ({ children, className, ...props }: any) => {
         const text = flattenText(children);
         const id = renderSlugger(text || 'section');
+        if (activeFile.csdnId) {
+          return <h2 id={id} className="text-2xl font-bold mt-10 mb-4 border-l-4 border-cyan-500 pl-3">{children}</h2>;
+        }
         return (
           <div className="relative mb-14 group">
             <h1
@@ -113,6 +119,7 @@ const MarkdownRendererComponent: React.FC<MarkdownRendererProps> = ({
             <img
               {...rest}
               src={resolvedSrc}
+              loading="lazy"
               alt={alt}
               referrerPolicy="no-referrer"
               data-preview-id={entry.id}

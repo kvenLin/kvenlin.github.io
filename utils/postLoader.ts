@@ -21,7 +21,7 @@ interface LoadPostsResult {
 
 // Simple Front Matter Parser (Regex based)
 const parseFrontMatter = (fileContent: string): ParsedPost => {
-  const frontMatterRegex = /^---\s*([\s\S]*?)\s*---\s*([\s\S]*)$/;
+  const frontMatterRegex = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)([\s\S]*)$/;
   const match = frontMatterRegex.exec(fileContent);
 
   if (!match) {
@@ -97,7 +97,8 @@ const parseFrontMatter = (fileContent: string): ParsedPost => {
 };
 
 export const loadPosts = async (): Promise<LoadPostsResult> => {
-  const modules = import.meta.glob('/posts/**/*.md', { query: '?raw', import: 'default' });
+  const previews = import.meta.glob<string>('/posts/**/*.md', { query: '?post-index', import: 'default', eager: true });
+  const modules = import.meta.glob<string>('/posts/**/*.md', { query: '?raw', import: 'default' });
 
   const folderMap: Record<string, FileSystemItem> = {};
   const fileItems: FileSystemItem[] = [];
@@ -147,8 +148,7 @@ export const loadPosts = async (): Promise<LoadPostsResult> => {
   };
 
   for (const fullPath in modules) {
-    const loadContent = modules[fullPath] as () => Promise<string>;
-    const rawContent = await loadContent();
+    const rawContent = previews[fullPath];
     const relativePath = fullPath.replace(/^\/posts\//, '');
     const segments = relativePath.split('/');
     const filename = segments.pop() || '';
@@ -164,8 +164,10 @@ export const loadPosts = async (): Promise<LoadPostsResult> => {
       .toLowerCase()}`;
 
     const fileItem: FileSystemItem = {
-      id,
-      name: filename,
+      id: metadata.csdnId ? 'post-csdn-' + metadata.csdnId : id,
+      csdnId: metadata.csdnId,
+      name: metadata.csdnId ? metadata.title + '.md' : filename,
+      loadBody: async () => parseFrontMatter(await modules[fullPath]()).content.trim(),
       type: FileType.FILE,
       parentId,
       date: metadata.date,
@@ -175,12 +177,12 @@ export const loadPosts = async (): Promise<LoadPostsResult> => {
     };
 
     fileItems.push(fileItem);
-    pushChild(parentId, fileItem.id);
   }
 
   const sortedFiles = fileItems.sort((a, b) => {
     return new Date(b.date || '').getTime() - new Date(a.date || '').getTime();
   });
+  sortedFiles.forEach(file => pushChild(file.parentId!, file.id));
 
   return {
     items: [...Object.values(folderMap), ...sortedFiles],

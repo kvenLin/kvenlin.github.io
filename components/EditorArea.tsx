@@ -85,8 +85,7 @@ export const EditorArea: React.FC<EditorAreaProps> = React.memo(({
     : 'text-[#5e6c8d] border-slate-200/80';
 
   useEffect(() => {
-    imageEntriesRef.current = [];
-    imageIdCounterRef.current = 0;
+    if (contentRef.current) contentRef.current.scrollTop = 0;
   }, [activeFileId]);
 
   const resolveImageSrc = useCallback(
@@ -349,11 +348,11 @@ export const EditorArea: React.FC<EditorAreaProps> = React.memo(({
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.2 }}
-              className="max-w-4xl mx-auto p-8 md:p-12 pb-32 min-h-full relative"
+              className="max-w-4xl mx-auto px-4 py-7 md:p-12 pb-32 min-h-full relative [overflow-wrap:anywhere]"
             >
               <div className="scanning-line" />
 
-              <div className={`flex items-center gap-2 text-xs font-mono mb-8 border-b pb-4 ${pathBarClasses}`}>
+              <div className={`hidden md:flex items-center gap-2 text-xs font-mono mb-8 border-b pb-4 ${pathBarClasses}`}>
                 <span className={isDark ? 'text-cyan-500/50' : 'text-cyan-600/70'}>~/project</span>
                 <span className={isDark ? 'text-gray-600' : 'text-slate-400'}>/</span>
                 <span>{activeFile.parentId?.replace('folder-', '')}</span>
@@ -362,8 +361,8 @@ export const EditorArea: React.FC<EditorAreaProps> = React.memo(({
               </div>
 
               {renderMarkdown && tocItems.length > 0 && (
-                <div className={`mb-12 rounded-2xl border p-6 shadow-2xl backdrop-blur-xl xl:hidden ${tocCardClasses}`}>
-                  <div className="flex items-center gap-3 mb-4">
+                <details className={`mb-6 rounded-xl border p-3 2xl:hidden ${tocCardClasses}`}>
+                  <summary className="flex items-center gap-3 cursor-pointer">
                     <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${isDark ? 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-300' : 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-600'}`}>
                       <Hash size={18} />
                     </div>
@@ -371,8 +370,8 @@ export const EditorArea: React.FC<EditorAreaProps> = React.memo(({
                       <p className={`text-xs tracking-[0.3em] uppercase ${isDark ? 'text-cyan-400/70' : 'text-cyan-600/80'}`}>Table of Contents</p>
                       <h4 className={`text-lg font-semibold ${isDark ? 'text-white' : 'text-slate-900'}`}>当前文章目录</h4>
                     </div>
-                  </div>
-                  <nav className="space-y-1">
+                  </summary>
+                  <nav className="space-y-1 mt-3">
                     {tocItems.map(item => (
                       <button
                         key={item.id}
@@ -387,11 +386,11 @@ export const EditorArea: React.FC<EditorAreaProps> = React.memo(({
                       </button>
                     ))}
                   </nav>
-                </div>
+                </details>
               )}
 
               {renderMarkdown && tocItems.length > 0 && (
-                <div className="hidden xl:block">
+                <div className="hidden 2xl:block">
                   <div className="fixed top-32 right-6 z-40">
                     <motion.div
                       initial={false}
@@ -454,13 +453,22 @@ export const EditorArea: React.FC<EditorAreaProps> = React.memo(({
 
               {renderMarkdown ? (
                 <div className="space-y-8">
+                  {activeFile.csdnId && (
+                    <header className="space-y-3 border-b border-slate-500/25 pb-6">
+                      <h1 className="font-bold text-2xl md:text-3xl leading-snug break-words">{activeFile.name.slice(0,-3)}</h1>
+                      <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
+                        <time dateTime={activeFile.date}>{activeFile.date?.slice(0,19).replace('T',' ')} UTC+8</time>
+                        <a className={isDark ? 'text-cyan-300' : 'text-cyan-800'} href={'https://blog.csdn.net/Box_clf/article/details/' + activeFile.csdnId} target="_blank" rel="noopener noreferrer">CSDN 原文 ↗</a>
+                      </div>
+                    </header>
+                  )}
                   <div className={
                     isDark 
                       ? 'prose prose-invert prose-lg max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-gray-100 prose-h2:text-2xl prose-h2:text-cyan-100 prose-h2:border-b prose-h2:border-white/10 prose-h2:pb-2 prose-h2:mt-12 prose-h3:text-xl prose-h3:text-cyan-50 prose-h3:mt-8 prose-p:text-slate-400 prose-p:leading-relaxed prose-strong:text-white prose-code:text-cyan-300 prose-code:bg-cyan-950/30 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:before:content-none prose-code:after:content-none prose-pre:bg-[#0b1120] prose-pre:border prose-pre:border-white/10 prose-pre:shadow-2xl prose-pre:rounded-xl prose-a:text-cyan-400 prose-a:no-underline hover:prose-a:underline hover:prose-a:text-cyan-300 prose-ul:list-disc prose-ul:pl-6 prose-li:marker:text-cyan-500 prose-li:text-slate-300 prose-ol:list-decimal prose-ol:pl-6 prose-li:marker:text-cyan-500'
                       : 'prose prose-lg max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-[#1f2e4c] prose-h2:text-2xl prose-h2:text-[#223255] prose-h2:border-b prose-h2:border-slate-200/80 prose-h2:pb-2 prose-h2:mt-12 prose-h3:text-xl prose-h3:text-[#2b3e63] prose-h3:mt-8 prose-p:text-[#3a4a64] prose-p:leading-relaxed prose-strong:text-[#1f2e4c] prose-code:text-rose-600 prose-code:bg-slate-100 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:before:content-none prose-code:after:content-none prose-pre:bg-[#ecf0f8] prose-pre:border prose-pre:border-slate-200 prose-pre:shadow-lg prose-pre:rounded-xl prose-a:text-cyan-600 prose-a:no-underline hover:prose-a:underline hover:prose-a:text-cyan-500 prose-ul:list-disc prose-ul:pl-6 prose-li:marker:text-cyan-500 prose-li:text-[#3a4a64] prose-ol:list-decimal prose-ol:pl-6 prose-li:marker:text-cyan-500'
                   }>
                     <MarkdownRenderer
-                      content={activeFile.content}
+                      content={activeFile.loadBody ? '加载中…' : activeFile.content}
                       activeFile={activeFile}
                       renderSlugger={renderSlugger}
                       handleAnchorNavigation={handleAnchorNavigation}

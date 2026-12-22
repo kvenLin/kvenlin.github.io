@@ -70,6 +70,12 @@ function App() {
                 loadSingleFile('resume.md', { id: 'file-resume', name: 'resume.md', parentId: 'folder-public', tags: ['career'] })
             ]);
             
+            const requested = new URLSearchParams(window.location.search).get('csdn');
+            const initialPost = requested && postsResult.items.find(item => item.csdnId === requested);
+            if (initialPost) {
+              setActiveFileId(initialPost.id);
+              setOpenFiles([initialPost.id]);
+            }
             setFileSystem(prev => {
                 const newFileSystem = { ...prev };
                 const { items, rootChildren } = postsResult;
@@ -103,6 +109,56 @@ function App() {
     };
     fetchData();
   }, []);
+
+  const currentPost = activeFileId ? fileSystem[activeFileId] : undefined;
+  const catalogReady = Object.values(fileSystem).some(item => item.csdnId);
+  const saveBodies = useCallback((loaded: [string, string][]) => {
+    setFileSystem(prev => {
+      const next = { ...prev };
+      for (const [id, content] of loaded) {
+        if (next[id]?.loadBody) next[id] = { ...next[id], content, loadBody: undefined };
+      }
+      return next;
+    });
+  }, []);
+
+  useEffect(() => {
+    if (!currentPost?.loadBody) return;
+    let live = true;
+    currentPost.loadBody().then(content => {
+      if (live) saveBodies([[currentPost.id, content]]);
+    }).catch(() => {
+      if (live) saveBodies([[currentPost.id, '文章加载失败，请刷新重试。']]);
+    });
+    return () => { live = false; };
+  }, [currentPost, saveBodies]);
+
+  // Load the complete search corpus only when full-text tools are opened.
+  useEffect(() => {
+    if (!(isPaletteOpen || isTerminalOpen) || !catalogReady) return;
+    let live = true;
+    const queue = Object.values(fileSystem).filter(item => item.loadBody);
+    const values: [string, string][] = [];
+    async function worker() {
+      while (live && queue.length) {
+        const item = queue.shift()!;
+        try { values.push([item.id, await item.loadBody!()]); }
+        catch (error) { console.warn('Post preview only', item.id, error); }
+      }
+    }
+    Promise.all(Array.from({ length: 6 }, worker)).then(() => {
+      if (live && values.length) saveBodies(values);
+    });
+    return () => { live = false; };
+  }, [isPaletteOpen, isTerminalOpen, catalogReady, saveBodies]);
+
+  useEffect(() => {
+    if (!catalogReady) return;
+    const url = new URL(window.location.href);
+    if (currentPost?.csdnId) url.searchParams.set('csdn', currentPost.csdnId);
+    else url.searchParams.delete('csdn');
+    if (url.href !== window.location.href) history.replaceState(null, '', url);
+  }, [currentPost?.csdnId, catalogReady]);
 
   // Restore sidebar width preference
   useEffect(() => {

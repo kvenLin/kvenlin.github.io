@@ -58,7 +58,7 @@ export const DashboardRecentPosts: React.FC<DashboardRecentPostsProps> = ({
             className={`group p-5 rounded-2xl cursor-pointer relative overflow-hidden transition-all flex flex-col h-full backdrop-blur-sm ${cardBase}`}
           >
             <div className="flex items-center justify-between mb-3 relative z-10">
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-3 min-w-0">
                 <IconHelper
                   name={post.name}
                   className={`transition-colors ${isDark ? 'group-hover:text-cyan-300' : 'group-hover:text-cyan-600'}`}
@@ -68,7 +68,7 @@ export const DashboardRecentPosts: React.FC<DashboardRecentPostsProps> = ({
                   {getDisplayTitle(post.name)}
                 </span>
               </div>
-              <span className={`text-xs font-mono px-2.5 py-1 rounded-md flex-shrink-0 ${metaPill}`}>{post.date}</span>
+              <span className={`text-xs font-mono px-2.5 py-1 rounded-md flex-shrink-0 ${metaPill}`}>{post.date?.slice(0, 10)}</span>
             </div>
             <p className={`text-sm truncate opacity-70 relative z-10 transition-all flex-1 ${excerptColor}`}>
               {post.content?.slice(0, 100).replace(/[#`]/g, '')}...
