@@ -3,8 +3,7 @@ title: "Springboot项目方式对接美团外卖提供的ERP厂商开放平台"
 date: 2018-06-11T23:38:51+08:00
 categories: [Java/Spring]
 tags: []
-csdnId: 80054805
-source: https://blog.csdn.net/Box_clf/article/details/80054805
+id: 80054805
 ---
 
 对于还是开发菜鸟阶段的我来说，走了不少弯路，包括文档的一些坑也是自己一个一个慢慢填的。总的来说美团提供的开放平台确实没有饿了么做的好，很多东西写的也不够清楚，希望通过这篇博客分享一些自己开发过程中遇到的一些问题和解决的经验方法。

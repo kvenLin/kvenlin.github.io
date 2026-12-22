@@ -1,0 +1,38 @@
+dialog.composer {max-width:none;max-height:none;width:100%;height:100dvh;background:var(--bg);border:0;border-radius:0}
+.composer[open] {display:flex;flex-direction:column}
+.composer header,.composer header button,.suggest {display:flex;align-items:center;gap:10px}
+.composer header {padding:15px 3vw;border-bottom:1px solid var(--line)}
+.composer header b {font-size:19px;white-space:nowrap}
+.composer header small {margin:0 auto 0 16px;color:var(--muted)}
+.composer header button:not(.icon),.swap {border:1px solid var(--line);border-radius:8px;white-space:nowrap;font-size:14px;padding:10px 14px}
+.composer .export {background:var(--accent);color:var(--bg);font-weight:600}
+.writing {padding:20px 3vw 3vw;display:flex;flex-direction:column;min-height:0;flex:1}
+.fields {display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fields label,.panes h2 {color:var(--muted);font-size:13px;font-weight:450}
+.fields input,.panes textarea {width:100%;background:var(--panel);border:1px solid var(--line);padding:10px 13px;font-size:15px;color:var(--ink);border-radius:7px;margin-top:7px;display:block;height:44px}
+.fields .doc-title {grid-column:1/-1;font-size:27px;font-weight:650;background:none;padding:0;margin:0;border:0;height:50px}
+.summary-input {grid-column:span 3}
+.suggest {font-size:12px;color:var(--accent);flex-wrap:wrap;padding-top:18px}
+.panes {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;min-height:0;flex:1;margin-top:22px}
+.panes section {min-height:0;display:flex;flex-direction:column}
+.panes section .prose h2 {color:var(--ink);font-weight:650}
+.panes textarea,.panes .prose {resize:none;line-height:1.9;flex:1;min-height:0;overflow:auto;padding:22px;font-family:var(--mono)}
+.panes .prose {font:16px/1.9 Geist,'Microsoft YaHei',sans-serif;margin-top:7px;border:1px solid var(--line);border-radius:7px}
+.panes .prose pre {background:var(--faint);border-radius:8px}
+.swap {display:none}
+@media(max-width:850px),(max-height:620px) {
+  .writing {display:block;overflow:visible}
+  .composer header {flex-wrap:wrap;gap:8px}
+  .composer header b,.composer header img {display:none}
+  .composer header small {order:2;flex-basis:100%;margin:0}
+  .composer header .icon {margin-left:auto}
+  .composer header button:not(.icon) {font-size:12px;padding:9px}
+  .fields {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .fields input {font-size:14px;padding:8px}
+  .summary-input {grid-column:1/-1}
+  .suggest:empty {display:none}
+  .panes {display:block;padding-bottom:30px}
+  .swap {display:inline-block;margin-top:12px}
+  .panes section {height:55svh;min-height:320px}
+  .panes:not(.preview) section:last-child,.panes.preview section:first-child {display:none}
+}

@@ -3,8 +3,7 @@ title: "通过手写SpringMVC理解IOC和DI"
 date: 2019-01-31T19:25:36+08:00
 categories: [Java/Spring]
 tags: [手写SpringMVC, IOC, DI, Spring]
-csdnId: 86717306
-source: https://blog.csdn.net/Box_clf/article/details/86717306
+id: 86717306
 ---
 
 # Demo结构和说明

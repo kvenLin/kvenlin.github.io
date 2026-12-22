@@ -3,8 +3,7 @@ title: "Mysql语句提示You can't specify target table 'XXX' for update in FROM
 date: 2018-09-18T19:52:19+08:00
 categories: [数据库]
 tags: []
-csdnId: 82753844
-source: https://blog.csdn.net/Box_clf/article/details/82753844
+id: 82753844
 ---
 
 错误提示:You can't specify target table 'XXX' for update in FROM clause

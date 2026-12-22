@@ -3,8 +3,7 @@ title: "SpringBoot Servlet容器启动解析"
 date: 2024-03-15T00:14:49+08:00
 categories: [Java/Spring]
 tags: [spring boot, java, 后端, SpringBoot源码解析]
-csdnId: 136725511
-source: https://blog.csdn.net/Box_clf/article/details/136725511
+id: 136725511
 ---
 
 ## 介绍

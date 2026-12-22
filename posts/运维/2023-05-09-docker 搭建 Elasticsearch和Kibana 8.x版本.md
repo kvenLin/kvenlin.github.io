@@ -3,8 +3,7 @@ title: "docker 搭建 Elasticsearch和Kibana 8.x版本"
 date: 2023-05-09T02:27:56+08:00
 categories: [运维]
 tags: [elasticsearch, docker, java]
-csdnId: 130570821
-source: https://blog.csdn.net/Box_clf/article/details/130570821
+id: 130570821
 ---
 
 参考: [docker入门：单机elasticsearch安装记录，保证无坑\_8月日更\_小鲍侃java\_InfoQ写作社区](https://xie.infoq.cn/article/7cc63fff5860ac7c7ac880e09)

@@ -3,8 +3,7 @@ title: "初识LangChain: LLM大模型与AI应用的粘合剂"
 date: 2024-04-20T17:33:20+08:00
 categories: [AI]
 tags: [人工智能, langchain, AI Agent]
-csdnId: 138004852
-source: https://blog.csdn.net/Box_clf/article/details/138004852
+id: 138004852
 ---
 
 ## 是什么以及发展过程

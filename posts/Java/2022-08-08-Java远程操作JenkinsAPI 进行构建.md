@@ -3,8 +3,7 @@ title: "Java远程操作JenkinsAPI 进行构建"
 date: 2022-08-08T15:28:45+08:00
 categories: [Java]
 tags: [java, jenkins, 后端]
-csdnId: 126228306
-source: https://blog.csdn.net/Box_clf/article/details/126228306
+id: 126228306
 ---
 
 # 配置

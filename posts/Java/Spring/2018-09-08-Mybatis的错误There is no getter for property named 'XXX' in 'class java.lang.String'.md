@@ -3,8 +3,7 @@ title: "Mybatis的错误There is no getter for property named 'XXX' in 'class ja
 date: 2018-09-08T11:56:43+08:00
 categories: [Java/Spring]
 tags: []
-csdnId: 82527951
-source: https://blog.csdn.net/Box_clf/article/details/82527951
+id: 82527951
 ---
 
 碰到错误时发现一直在mepper的xml文件查询出错

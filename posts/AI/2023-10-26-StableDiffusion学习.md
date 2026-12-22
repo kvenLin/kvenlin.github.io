@@ -3,8 +3,7 @@ title: "StableDiffusion学习"
 date: 2023-10-26T00:46:05+08:00
 categories: [AI]
 tags: [AI作画, stable diffusion, AIGC]
-csdnId: 134046720
-source: https://blog.csdn.net/Box_clf/article/details/134046720
+id: 134046720
 ---
 
 # 模型推荐

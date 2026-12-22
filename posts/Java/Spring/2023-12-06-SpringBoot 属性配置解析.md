@@ -3,8 +3,7 @@ title: "SpringBoot 属性配置解析"
 date: 2023-12-06T23:49:09+08:00
 categories: [Java/Spring]
 tags: [spring boot, 后端, java, 属性配置解析, SpringBoot源码解析]
-csdnId: 134843922
-source: https://blog.csdn.net/Box_clf/article/details/134843922
+id: 134843922
 ---
 
 ## 属性配置介绍

@@ -3,8 +3,7 @@ title: "基于docker容器化的jenkins2.406升级迁移(jdk8升级jdk11)"
 date: 2023-05-26T16:31:14+08:00
 categories: [Java]
 tags: [docker, jenkins, java]
-csdnId: 130889727
-source: https://blog.csdn.net/Box_clf/article/details/130889727
+id: 130889727
 ---
 
 # 查看基础配置

@@ -3,8 +3,7 @@ title: "Hyperledger Fabric1.0版本的环境搭建(初学者)"
 date: 2018-09-08T23:42:01+08:00
 categories: [区块链]
 tags: []
-csdnId: 82534469
-source: https://blog.csdn.net/Box_clf/article/details/82534469
+id: 82534469
 ---
 
 之前看很多博客都写的差不多但是有写细节性的东西并没有写,这里写一下自己的搭建过程中碰到的问题

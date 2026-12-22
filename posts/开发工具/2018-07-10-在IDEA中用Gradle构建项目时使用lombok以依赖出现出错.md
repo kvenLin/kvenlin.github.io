@@ -3,8 +3,7 @@ title: "在IDEA中用Gradle构建项目时使用lombok以依赖出现出错"
 date: 2018-07-10T21:27:36+08:00
 categories: [开发工具]
 tags: []
-csdnId: 80992121
-source: https://blog.csdn.net/Box_clf/article/details/80992121
+id: 80992121
 ---
 
 情景: 之情一直是使用Maven构建的项目并且导入依赖后都可以正常使用,但是在换成Gradle时出现了不论使用什么版本的lombok的依赖都会提示@Sl4j注解的log找不到,但是编辑界面是不会报错的,在运行时才会提示错误

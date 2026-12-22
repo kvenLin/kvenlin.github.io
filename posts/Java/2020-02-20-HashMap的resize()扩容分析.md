@@ -3,11 +3,10 @@ title: "HashMap的resize()扩容分析"
 date: 2020-02-20T21:28:11+08:00
 categories: [Java]
 tags: [HashMap, resize, 扩容, java, jdk源码]
-csdnId: 104414723
-source: https://blog.csdn.net/Box_clf/article/details/104414723
+id: 104414723
 ---
 
-之前有对HashMap的核心源码[put流程](/?csdn=88756831)进行过分析,今天来分析一下resize流程以及移动元素时计算索引的原理。
+之前有对HashMap的核心源码[put流程](/?post=88756831)进行过分析,今天来分析一下resize流程以及移动元素时计算索引的原理。
 
 # 源码分析
 

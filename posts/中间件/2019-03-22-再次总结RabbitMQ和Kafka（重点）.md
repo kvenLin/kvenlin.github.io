@@ -3,8 +3,7 @@ title: "再次总结RabbitMQ和Kafka（重点）"
 date: 2019-03-22T13:20:11+08:00
 categories: [中间件]
 tags: []
-csdnId: 88738437
-source: https://blog.csdn.net/Box_clf/article/details/88738437
+id: 88738437
 ---
 
 * * *

@@ -3,8 +3,7 @@ title: "pom文件中自定义的repository不生效"
 date: 2023-01-17T21:47:58+08:00
 categories: [开发工具]
 tags: []
-csdnId: 128661790
-source: https://blog.csdn.net/Box_clf/article/details/128661790
+id: 128661790
 ---
 
 # 问题描述

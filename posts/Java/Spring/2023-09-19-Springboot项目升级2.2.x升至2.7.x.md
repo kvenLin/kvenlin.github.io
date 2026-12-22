@@ -3,8 +3,7 @@ title: "Springboot项目升级2.2.x升至2.7.x"
 date: 2023-09-19T01:56:04+08:00
 categories: [Java/Spring]
 tags: [数据库, java, mysql]
-csdnId: 133005054
-source: https://blog.csdn.net/Box_clf/article/details/133005054
+id: 133005054
 ---
 
 # 依赖管理

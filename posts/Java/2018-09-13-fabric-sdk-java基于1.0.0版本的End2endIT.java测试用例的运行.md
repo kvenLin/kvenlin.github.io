@@ -3,8 +3,7 @@ title: "fabric-sdk-java基于1.0.0版本的End2endIT.java测试用例的运行"
 date: 2018-09-13T11:45:33+08:00
 categories: [Java]
 tags: [fabric, java, 运维]
-csdnId: 82683417
-source: https://blog.csdn.net/Box_clf/article/details/82683417
+id: 82683417
 ---
 
 因为楼主也是才接触区块链不久只能就自己踩的坑说一下自己的解决方案，如果有什么地方说的不对的，请留言指正。
@@ -13,7 +12,7 @@ source: https://blog.csdn.net/Box_clf/article/details/82683417
 
 首先在使用fabric-sdk时确保你的docker镜像和环境没有问题(特别注意版本的问题),一般在运行fabric hyperledger通过e2e-cli的测试链环境应该就没有什么问题了。如果还没有搭建好docker环境的可以参考之前的博客：
 
-[Hyperledger Fabric1.0版本的环境搭建(初学者)\_小白能用hyperledger fabric吗-CSDN博客](/?csdn=82534469)
+[Hyperledger Fabric1.0版本的环境搭建(初学者)\_小白能用hyperledger fabric吗-CSDN博客](/?post=82534469)
 
 ## 2.获取fabric-sdk-java源码
 

@@ -3,8 +3,7 @@ title: "SpringBoot-LangChain4j核心源码分析"
 date: 2024-07-20T22:09:47+08:00
 categories: [AI]
 tags: [spring boot, 后端, java, langchain, langchain4j, ai-agent, AI Agent]
-csdnId: 140578380
-source: https://blog.csdn.net/Box_clf/article/details/140578380
+id: 140578380
 ---
 
 ## 跟踪一个aiService的调用流程

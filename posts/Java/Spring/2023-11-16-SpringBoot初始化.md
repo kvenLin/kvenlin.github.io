@@ -3,8 +3,7 @@ title: "SpringBoot初始化"
 date: 2023-11-16T00:50:13+08:00
 categories: [Java/Spring]
 tags: [spring boot, java, 后端, SpringBoot源码解析]
-csdnId: 134432461
-source: https://blog.csdn.net/Box_clf/article/details/134432461
+id: 134432461
 ---
 
 # Springboot启动流程

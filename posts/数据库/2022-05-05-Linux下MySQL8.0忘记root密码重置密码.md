@@ -3,8 +3,7 @@ title: "Linux下MySQL8.0忘记root密码重置密码"
 date: 2022-05-05T22:49:43+08:00
 categories: [数据库]
 tags: [linux, mysql, linux配置, 后端]
-csdnId: 124599166
-source: https://blog.csdn.net/Box_clf/article/details/124599166
+id: 124599166
 ---
 
 # 1.修改MySQL设置为免密

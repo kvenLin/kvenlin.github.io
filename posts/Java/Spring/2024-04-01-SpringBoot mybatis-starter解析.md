@@ -3,8 +3,7 @@ title: "SpringBoot mybatis-starter解析"
 date: 2024-04-01T22:43:15+08:00
 categories: [Java/Spring]
 tags: [mybatis, spring boot, java, SpringBoot源码解析]
-csdnId: 137249425
-source: https://blog.csdn.net/Box_clf/article/details/137249425
+id: 137249425
 ---
 
 ## mybatis-starter使用指南

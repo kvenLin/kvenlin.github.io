@@ -3,8 +3,7 @@ title: "LangChain4j-RAG高级-检索增强器"
 date: 2024-07-28T22:53:28+08:00
 categories: [AI]
 tags: [LangChan4j, AI-Agent实现, 人工智能, 大模型应用, AI Agent]
-csdnId: 140758017
-source: https://blog.csdn.net/Box_clf/article/details/140758017
+id: 140758017
 ---
 
 # Retrieval Augmentor 检索增强器

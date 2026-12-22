@@ -3,8 +3,7 @@ title: "ActivitiIllegalArgumentException: Variable assigneeList‘ is not a Coll
 date: 2022-04-25T17:19:32+08:00
 categories: [Java/Spring]
 tags: [activiti, activiti7, 工作流, Bug记录]
-csdnId: 124409652
-source: https://blog.csdn.net/Box_clf/article/details/124409652
+id: 124409652
 ---
 
 记录activiti7.1.0.M5版本在多实例任务通过时会发现报错, 即使设置了assigneeList的list数据但是提示的是转换有问题

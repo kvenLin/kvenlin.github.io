@@ -3,8 +3,7 @@ title: "使用IDEA构建一个自己的基于maven的SpringBoot脚手架"
 date: 2020-02-28T16:21:44+08:00
 categories: [Java/Spring]
 tags: [java, maven, 脚手架]
-csdnId: 104542841
-source: https://blog.csdn.net/Box_clf/article/details/104542841
+id: 104542841
 ---
 
 现在配置新开一个项目都会需要自己重新导入一次依赖,重新建立项目包的结构等等,会浪费很多不必要的时间和精力所以我们可以通过maven搭建一个自己的脚手架,在每次新建项目时都可以自动的引入需要的一些工具。

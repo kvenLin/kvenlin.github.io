@@ -3,8 +3,7 @@ title: "SpringBoot和SpringCloud下的ContextRefreshedEvent事件踩坑"
 date: 2020-04-01T22:05:46+08:00
 categories: [Java/Spring]
 tags: [spring boot, spring cloud, java, question]
-csdnId: 105256645
-source: https://blog.csdn.net/Box_clf/article/details/105256645
+id: 105256645
 ---
 
 # 前言

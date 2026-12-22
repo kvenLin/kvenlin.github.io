@@ -3,8 +3,7 @@ title: "Hyperledger Fabric搭建链时遇到的问题及解决方案"
 date: 2018-09-13T09:55:58+08:00
 categories: [区块链]
 tags: []
-csdnId: 82588062
-source: https://blog.csdn.net/Box_clf/article/details/82588062
+id: 82588062
 ---
 
 使用make cryptogen命令遇到错误:
@@ -21,7 +20,7 @@ source: https://blog.csdn.net/Box_clf/article/details/82588062
 
 ![](/img/csdn/318f982858e97e6ba08c7450.png)
 
-详细的环境配置参考上一篇博客:[Hyperledger Fabric1.0版本的环境搭建(初学者)\_小白能用hyperledger fabric吗-CSDN博客](/?csdn=82534469)
+详细的环境配置参考上一篇博客:[Hyperledger Fabric1.0版本的环境搭建(初学者)\_小白能用hyperledger fabric吗-CSDN博客](/?post=82534469)
 
 异常2:
 

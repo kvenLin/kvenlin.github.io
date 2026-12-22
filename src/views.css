@@ -1,0 +1,73 @@
+.section {padding-top:62px}
+.headline,.headline>a,.headline .tools,.list-controls,.list-controls>*,.topics,.topics a,.related a,.galaxies button,.project-grid h2 a,.project-grid article>div,.project-grid article>div a,.contact {display:flex;align-items:center;gap:9px}
+.headline {justify-content:space-between;margin:13px 0 34px}
+.headline h1 {font-size:clamp(32px,3.1vw,48px);font-weight:660;letter-spacing:-.8px}
+.headline h1 sup {font-size:.42em;font-weight:500;vertical-align:super;color:var(--muted)}
+.headline>a,.headline .tools>* {border-radius:8px;border:1px solid var(--line);padding:10px 16px;font-size:14px;color:var(--copy)}
+.headline>a:hover,.headline .tools>*:hover,.topics a:hover,.topics a.current {color:var(--accent);border-color:currentColor}
+.archive .topics {margin-bottom:22px;gap:10px;flex-wrap:wrap}
+.topics a {border-radius:8px;background:var(--faint);border:1px solid transparent;font-size:14px;padding:9px 16px}
+.topics a.current {background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+.list-controls {justify-content:space-between;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted);padding:10px 0 22px}
+.list-controls select {padding-right:4px}
+.list-controls option {background:var(--bg)}
+.archive .year {font:600 24px Geist,sans-serif;color:var(--accent);margin:32px 0 3px}
+.universe {display:grid;grid-template-columns:minmax(0,1fr) 275px;gap:28px;align-items:start}
+.space {position:relative;border:1px solid #ffffff26;border-radius:17px;background:#080c17;color:#e6efff;overflow:hidden}
+.space:before {content:'';position:absolute;inset:0;background:linear-gradient(90deg,#080a15ae,#080b12d6),url(/art/stars-sm.webp) 70% 50%/cover;opacity:.6;pointer-events:none}
+.star-scroll {overflow:auto;position:relative;max-height:clamp(440px,39vw,600px);overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#ffffff27 transparent}
+.star-scroll svg {display:block}
+.star {cursor:pointer}
+.star circle:nth-child(2) {filter:drop-shadow(0 0 5px currentColor)}
+.zoom {position:absolute;display:flex;gap:7px;top:12px;left:12px}
+.zoom .icon {background:#090b11bb;border:1px solid #ffffff22}
+.galaxies {display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.galaxies button {padding:12px 8px;font-size:13px;border-radius:8px;gap:7px;white-space:nowrap}
+.galaxies i {height:8px;width:8px;border-radius:50%}
+.galaxies small {color:var(--muted);margin-left:auto;font-size:12px}
+.galaxies button:hover,.galaxies button[aria-pressed=true] {background:var(--faint);box-shadow:inset 0 0 0 1px var(--line)}
+.chosen {display:block;min-height:175px;margin-top:20px;padding:21px 18px;border:1px solid var(--line);background:var(--panel);border-radius:14px}
+.chosen strong {display:block;line-height:1.65;font-size:18px;margin:9px 0 22px;overflow-wrap:anywhere}
+.chosen small {color:var(--muted)}
+.chosen span {display:flex;gap:5px;align-items:center;color:var(--accent);font-size:14px}
+.related {margin:42px 0 0}
+.related h2 {margin-bottom:12px}
+.related a {justify-content:space-between;border-bottom:1px solid var(--line);padding:18px 0;font-size:16px;overflow-wrap:anywhere}
+.related a:hover,.project-grid a:hover,.bio a:hover {color:var(--accent)}
+.panorama {border-radius:16px;width:100%;aspect-ratio:4.2;object-fit:cover;object-position:75% 55%}
+.bio {max-width:760px;margin:40px auto 0;line-height:2;font-size:17px;color:var(--copy)}
+.bio>p {margin-bottom:1em}
+.bio a {color:var(--accent)}
+.bio details {border-top:1px solid var(--line);margin-top:36px;padding:24px 0}
+.bio summary {font-weight:600;cursor:pointer}
+.bio .prose {margin-top:28px}
+.project-grid {display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.project-grid article {display:flex;flex-direction:column;border:1px solid var(--line);padding:32px;background:var(--panel);border-radius:15px;align-items:flex-start}
+.project-grid article>svg {color:var(--accent)}
+.project-grid article small {margin-top:22px;color:var(--muted)}
+.project-grid h2 {font-size:24px;margin:6px 0 14px}
+.project-grid article p {line-height:1.9;color:var(--copy);margin-bottom:28px}
+.project-grid article>div {margin-top:auto;font-size:14px;gap:26px}
+@media (max-width:960px) {
+  .universe {grid-template-columns:minmax(0,1fr)}
+  .galaxies {display:flex;overflow:auto;gap:10px;padding-bottom:5px}
+  .chosen {min-height:0;margin-top:12px}
+}
+@media (max-width:760px) {
+  .section {padding-top:36px}
+  .headline {margin-bottom:22px;flex-wrap:wrap}
+  .headline h1 {font-size:29px}
+  .headline>a,.headline .tools>* {padding:9px 10px;font-size:13px;gap:6px}
+  .headline .tools {gap:6px}
+  .archive .topics {gap:7px}
+  .topics a {padding:7px 10px;font-size:13px}
+  .project-grid {grid-template-columns:1fr;gap:16px}
+  .project-grid article {padding:22px}
+  .panorama {aspect-ratio:1.7}
+  .bio {margin-top:24px}
+  .star-scroll {max-height:390px}
+  .universe {gap:14px}
+  .galaxies {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  .galaxies button {padding:10px 6px;gap:5px;font-size:12px}
+  .galaxies button small {display:none}
+}

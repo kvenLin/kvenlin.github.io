@@ -3,8 +3,7 @@ title: "Ubuntu查看CPU占用和使用情况"
 date: 2018-01-25T21:29:12+08:00
 categories: [运维]
 tags: []
-csdnId: 79166803
-source: https://blog.csdn.net/Box_clf/article/details/79166803
+id: 79166803
 ---
 
 方法1：可以直接使用$:top命令来查看

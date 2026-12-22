@@ -3,8 +3,7 @@ title: "Java后端整合科大讯飞语音合成api————pcm格式和wav�
 date: 2020-03-08T20:08:45+08:00
 categories: [Java]
 tags: [语音合成, pcm, wav, 科大讯飞, 后端]
-csdnId: 104733850
-source: https://blog.csdn.net/Box_clf/article/details/104733850
+id: 104733850
 ---
 
 # 踩坑

@@ -3,8 +3,7 @@ title: "SpringBoot 配置类解析"
 date: 2024-01-27T23:14:30+08:00
 categories: [Java/Spring]
 tags: [spring boot, java, spring, SpringBoot源码解析]
-csdnId: 135890186
-source: https://blog.csdn.net/Box_clf/article/details/135890186
+id: 135890186
 ---
 
 # 全局流程解析

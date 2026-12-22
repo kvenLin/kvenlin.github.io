@@ -3,8 +3,7 @@ title: "innodb内存结构-bufferpool"
 date: 2021-05-22T00:13:22+08:00
 categories: [数据库]
 tags: []
-csdnId: 117136639
-source: https://blog.csdn.net/Box_clf/article/details/117136639
+id: 117136639
 ---
 
 # innodb-buffer pool

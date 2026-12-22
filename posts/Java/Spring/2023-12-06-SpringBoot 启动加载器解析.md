@@ -3,8 +3,7 @@ title: "SpringBoot 启动加载器解析"
 date: 2023-12-06T23:45:18+08:00
 categories: [Java/Spring]
 tags: [java, spring boot, 启动加载解析, SpringBoot源码解析]
-csdnId: 134843869
-source: https://blog.csdn.net/Box_clf/article/details/134843869
+id: 134843869
 ---
 
 ## 计时器介绍

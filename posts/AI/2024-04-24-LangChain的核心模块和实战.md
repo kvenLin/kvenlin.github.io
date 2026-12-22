@@ -3,8 +3,7 @@ title: "LangChain的核心模块和实战"
 date: 2024-04-24T23:23:01+08:00
 categories: [AI]
 tags: [langchain, python, ai, AI Agent]
-csdnId: 138172460
-source: https://blog.csdn.net/Box_clf/article/details/138172460
+id: 138172460
 ---
 
 ## 主要模型

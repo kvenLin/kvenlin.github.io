@@ -3,8 +3,7 @@ title: "LangChain4j-RAG基础"
 date: 2024-07-27T22:58:09+08:00
 categories: [AI]
 tags: [langchain, LangChan4j, java, 人工智能, AI Agent]
-csdnId: 140742838
-source: https://blog.csdn.net/Box_clf/article/details/140742838
+id: 140742838
 ---
 
 # RAG是什么

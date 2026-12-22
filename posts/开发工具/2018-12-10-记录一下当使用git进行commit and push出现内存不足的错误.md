@@ -3,8 +3,7 @@ title: "记录一下当使用git进行commit and push出现内存不足的错误
 date: 2018-12-10T16:08:57+08:00
 categories: [开发工具]
 tags: [idea]
-csdnId: 84941597
-source: https://blog.csdn.net/Box_clf/article/details/84941597
+id: 84941597
 ---
 
 [参考的解决方案](https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000013384-IntelliJ-Idea-2016-memory-problems-on-OSX)

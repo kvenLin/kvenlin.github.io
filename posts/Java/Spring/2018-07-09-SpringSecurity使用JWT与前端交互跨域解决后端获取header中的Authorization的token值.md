@@ -3,8 +3,7 @@ title: "SpringSecurity使用JWT与前端交互跨域解决后端获取header中�
 date: 2018-07-09T17:07:19+08:00
 categories: [Java/Spring]
 tags: [前端, 交互]
-csdnId: 80973391
-source: https://blog.csdn.net/Box_clf/article/details/80973391
+id: 80973391
 ---
 
 主要问题:针对前后端分离后,前端使用ajax进行请求，存在一些跨域的问题。

@@ -3,8 +3,7 @@ title: "SpringBoot 日志系统解析"
 date: 2024-04-14T01:05:34+08:00
 categories: [Java/Spring]
 tags: [spring boot, java, 单元测试, SpringBoot源码解析]
-csdnId: 137730073
-source: https://blog.csdn.net/Box_clf/article/details/137730073
+id: 137730073
 ---
 
 ## 日志实现框架

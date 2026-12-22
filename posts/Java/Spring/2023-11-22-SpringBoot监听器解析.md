@@ -3,8 +3,7 @@ title: "SpringBoot监听器解析"
 date: 2023-11-22T22:34:52+08:00
 categories: [Java/Spring]
 tags: [java, spring, springboot, SpringBoot源码解析]
-csdnId: 134564560
-source: https://blog.csdn.net/Box_clf/article/details/134564560
+id: 134564560
 ---
 
 ## 监听器模式介绍

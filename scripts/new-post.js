@@ -82,13 +82,13 @@ if (fs.existsSync(targetPath)) {
 // Create content with frontmatter
 const formatList = (items, fallback) => {
   const source = items.length ? items : [fallback];
-  return source.map(item => `  - ${item}`).join('\n');
+  return source.map(item => `  - ${JSON.stringify(item)}`).join('\n');
 };
 
 const categoryList = categorySegments.length ? [categorySegments.join('/')] : [];
 
 const content = `---
-title: ${title}
+title: ${JSON.stringify(title)}
 date: ${dateStr}
 tags: 
   - draft

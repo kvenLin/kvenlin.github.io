@@ -3,8 +3,7 @@ title: "LangChain4j实战"
 date: 2024-06-09T19:44:13+08:00
 categories: [AI]
 tags: [spring boot, langchain, LangChan4j, AI-Agent实现, 人工智能, AI Agent]
-csdnId: 139564953
-source: https://blog.csdn.net/Box_clf/article/details/139564953
+id: 139564953
 ---
 
 # 基础

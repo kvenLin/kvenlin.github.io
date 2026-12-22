@@ -3,8 +3,7 @@ title: "搭建基于docker的fastDFS服务----结合SpringBoot进行图片上传
 date: 2020-03-05T19:25:23+08:00
 categories: [Java/Spring]
 tags: [fastdfs, 文件服务器, Spring]
-csdnId: 104680369
-source: https://blog.csdn.net/Box_clf/article/details/104680369
+id: 104680369
 ---
 
 平常开发难免会需要图片的上传和下载，所以搭建一个自己的图片服务器是很必要的。不仅仅便于后端存储只需要存url，前端也可以直接通过url展示图片。

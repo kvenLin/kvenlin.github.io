@@ -3,8 +3,7 @@ title: "LangChain知识库构建与RAG设计"
 date: 2024-06-03T23:23:09+08:00
 categories: [AI]
 tags: [langchain, AI Agent]
-csdnId: 139426816
-source: https://blog.csdn.net/Box_clf/article/details/139426816
+id: 139426816
 ---
 
 ## RAG:检索增强生成是什么?

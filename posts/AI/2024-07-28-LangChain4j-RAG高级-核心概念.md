@@ -3,8 +3,7 @@ title: "LangChain4j-RAG高级-核心概念"
 date: 2024-07-28T03:20:47+08:00
 categories: [AI]
 tags: [langchain, LangChan4j, 人工智能, RAG, AI Agent]
-csdnId: 140744983
-source: https://blog.csdn.net/Box_clf/article/details/140744983
+id: 140744983
 ---
 
 # RetrievalAugmentor整体概念

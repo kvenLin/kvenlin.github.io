@@ -3,8 +3,7 @@ title: "如何将IDEA的Springboot项目打包到服务器进行后台运行"
 date: 2018-04-23T19:12:19+08:00
 categories: [Java/Spring]
 tags: [intellij-idea, spring boot, linux]
-csdnId: 79966542
-source: https://blog.csdn.net/Box_clf/article/details/79966542
+id: 79966542
 ---
 
 希望可以帮到刚刚用到服务器的初学者，对于踩坑走弯路我觉得还是去踩一些有价值的坑走一些技术含量的弯路会比较好，所以没必要浪费太多的时间在配置和环境搭建上。以上是我对自身实际的一些观点。

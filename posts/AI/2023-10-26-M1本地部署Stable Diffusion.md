@@ -3,8 +3,7 @@ title: "M1本地部署Stable Diffusion"
 date: 2023-10-26T00:47:05+08:00
 categories: [AI]
 tags: [stable diffusion]
-csdnId: 134046738
-source: https://blog.csdn.net/Box_clf/article/details/134046738
+id: 134046738
 ---
 
 # 下载安装

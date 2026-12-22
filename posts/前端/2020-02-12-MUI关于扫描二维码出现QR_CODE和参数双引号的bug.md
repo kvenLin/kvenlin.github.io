@@ -3,8 +3,7 @@ title: "MUI关于扫描二维码出现QR_CODE和参数双引号的bug"
 date: 2020-02-12T18:44:40+08:00
 categories: [前端]
 tags: [javascript]
-csdnId: 104283050
-source: https://blog.csdn.net/Box_clf/article/details/104283050
+id: 104283050
 ---
 
 对于MUI的框架在使用摄像头直接扫码和选择相册图片进行扫码得出的参数不一致。

@@ -3,8 +3,7 @@ title: "基于Springboot项目使用jconsole远程监控JVM"
 date: 2019-03-08T15:25:43+08:00
 categories: [Java/Spring]
 tags: [jconsole, JVM]
-csdnId: 88344631
-source: https://blog.csdn.net/Box_clf/article/details/88344631
+id: 88344631
 ---
 
 首先在服务器终端设置环境变量，主要是便于每次启动项目时使用：

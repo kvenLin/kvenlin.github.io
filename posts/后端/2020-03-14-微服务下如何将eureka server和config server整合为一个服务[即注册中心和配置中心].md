@@ -3,8 +3,7 @@ title: "微服务下如何将eureka server和config server整合为一个服务[
 date: 2020-03-14T20:51:01+08:00
 categories: [后端]
 tags: [eureka, config, 配置中心和注册中心整合, java]
-csdnId: 104865878
-source: https://blog.csdn.net/Box_clf/article/details/104865878
+id: 104865878
 ---
 
 # 前言

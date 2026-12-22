@@ -3,8 +3,7 @@ title: "Jenkins, docker-compose动态修改镜像版本升级部署"
 date: 2023-01-17T21:28:04+08:00
 categories: [运维]
 tags: [jenkins, docker, 镜像升级, 后端]
-csdnId: 128648236
-source: https://blog.csdn.net/Box_clf/article/details/128648236
+id: 128648236
 ---
 
 # docker-compose镜像版本动态控制
